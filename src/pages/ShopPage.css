@@ -1,0 +1,149 @@
+.shop {
+  padding: 2rem 1.5rem 5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.shop__title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 2rem;
+}
+
+.shop__balance {
+  margin: 0 0 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.shop__error {
+  margin: 0 0 1rem;
+  color: var(--accent-red);
+  font-size: 0.9rem;
+}
+
+.shop__section {
+  margin-bottom: 2rem;
+}
+
+.shop__section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--panel-beige-border);
+}
+
+.shop--loading {
+  padding: 2rem;
+  text-align: center;
+}
+
+.shop__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--panel-beige);
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 12px;
+}
+
+.shop__item {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.7);
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 8px;
+}
+
+.shop__item-preview {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #e0e0e0;
+}
+
+.shop__item-preview--circle {
+  border-radius: 50%;
+}
+
+.shop__item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.shop__item-img--circle {
+  object-fit: cover;
+}
+
+.shop__item-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #8b7355 0%, #6b5344 100%);
+}
+
+.shop__item-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.shop__item-type {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.shop__item-price {
+  font-size: 0.9rem;
+}
+
+.shop__item-buy {
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  background: var(--accent-red);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.shop__item-buy:disabled {
+  background: #9e9e9e;
+  cursor: not-allowed;
+}
+
+.shop__item-owned {
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  background: #e0e0e0;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.shop__footer {
+  padding: 0 0.5rem;
+}
+
+.shop__my-items {
+  padding: 0.6rem 1.25rem;
+  background-color: var(--panel-beige);
+  color: var(--text-dark);
+  font-weight: 600;
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 8px;
+}
+
+.shop__my-items:hover {
+  background-color: #ddd5c8;
+}

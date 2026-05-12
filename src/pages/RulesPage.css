@@ -1,0 +1,53 @@
+.rules {
+  padding: 2rem 1.5rem 3rem;
+}
+
+.rules__inner {
+  max-width: 640px;
+  margin: 0 auto;
+  color: var(--text-white);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.rules__title {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 2rem;
+  letter-spacing: 0.02em;
+}
+
+.rules__heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.rules__heading:first-of-type {
+  margin-top: 0;
+}
+
+.rules ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.rules li {
+  margin-bottom: 0.35rem;
+}
+
+.rules p {
+  margin: 0.25rem 0 0;
+}
+
+.rules__back {
+  display: inline-block;
+  margin-top: 2rem;
+  font-weight: 600;
+  color: var(--panel-beige);
+}
+
+.rules__back:hover {
+  text-decoration: underline;
+}

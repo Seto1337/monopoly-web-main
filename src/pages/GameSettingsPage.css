@@ -1,0 +1,139 @@
+.game-settings {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.game-settings__title {
+  margin: 0 0 2rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.game-settings__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background-color: var(--panel-beige);
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.game-settings__label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.game-settings__label--row {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-settings__select {
+  padding: 0.6rem 2rem 0.6rem 0.75rem;
+  background-color: var(--panel-beige);
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 6px;
+  font-size: 1rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%232c2419' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
+
+.game-settings__toggle {
+  width: 48px;
+  height: 26px;
+  padding: 2px;
+  background-color: var(--panel-beige-border);
+  border: 2px solid var(--text-dark);
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.game-settings__toggle-slider {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background-color: var(--text-dark);
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.game-settings__toggle--on .game-settings__toggle-slider {
+  transform: translateX(22px);
+}
+
+.game-settings__toggle--on {
+  background-color: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.game-settings__toggle--on .game-settings__toggle-slider {
+  background-color: white;
+}
+
+.game-settings__error,
+.game-settings__muted {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+}
+
+.game-settings__error { color: var(--accent-red); }
+.game-settings__muted { color: var(--text-muted); }
+
+.game-settings__friends {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.game-settings__friend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.game-settings__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.game-settings__btn {
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 2px solid;
+  text-align: center;
+}
+
+.game-settings__btn--primary {
+  background-color: var(--accent-red);
+  color: var(--text-white);
+  border-color: var(--accent-red-hover);
+}
+
+.game-settings__btn--primary:hover {
+  background-color: var(--accent-red-hover);
+}
+
+.game-settings__btn--secondary {
+  background-color: var(--panel-beige);
+  color: var(--text-dark);
+  border-color: var(--panel-beige-border);
+}
+
+.game-settings__btn--secondary:hover {
+  background-color: #ddd5c8;
+}

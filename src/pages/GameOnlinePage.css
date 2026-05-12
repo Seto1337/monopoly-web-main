@@ -1,0 +1,36 @@
+.game-online {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.game-online__card {
+  padding: 2rem;
+  background-color: var(--panel-beige);
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 12px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.game-online__message {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+
+.game-online__back {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background-color: var(--panel-beige);
+  color: var(--text-dark);
+  font-weight: 700;
+  border: 2px solid var(--panel-beige-border);
+  border-radius: 8px;
+}
+
+.game-online__back:hover {
+  background-color: #ddd5c8;
+}

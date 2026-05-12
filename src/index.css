@@ -1,0 +1,45 @@
+/* Monopoly Kazan — глобальные стили */
+:root {
+  --bg-dark-green: #1a3c34;
+  --bg-green: #234a40;
+  --panel-beige: #e8e0d5;
+  --panel-beige-border: #c4b59a;
+  --accent-red: #b71c1c;
+  --accent-red-hover: #8b0000;
+  --accent-orange: #e65100;
+  --text-dark: #2c2419;
+  --text-white: #fff;
+  --text-muted: #5a5248;
+  --color-brown: #5d4037;
+  --color-light_blue: #4fc3f7;
+  --color-pink: #f48fb1;
+  --color-orange: #ff9800;
+  --color-red: #e53935;
+  --color-yellow: #fdd835;
+  --color-green: #43a047;
+  --color-dark_blue: #1565c0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-dark-green);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
